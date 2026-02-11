@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Jameel - Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <div class="header-container">
+        <h1>Muhammad Jameel</h1>
+        <input type="checkbox" id="menu-toggle" aria-label="Toggle menu" />
+        <label for="menu-toggle" class="hamburger" aria-label="Menu"
+          >&#9776;</label
+        >
+        <nav class="main-nav">
+          <a href="#about-me">About Me</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact-me">Contact Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- About Section -->
+      <section id="about-me" class="section">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="profile-container">
+            <img
+              class="profile-picture"
+              src="profile.png"
+              alt="Muhammad Jameel Profile Picture"
+              width="150"
+              height="150"
+            />
+          </div>
+          <div class="about-content">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore
+              culpa reprehenderit aliquid beatae voluptatem ut et quidem ipsum
+              hic, nesciunt incidunt ipsa modi sunt ipsam libero velit
+              architecto magnam.
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore
+              culpa reprehenderit aliquid beatae voluptatem ut et quidem ipsum
+              hic, nesciunt incidunt ipsa modi sunt ipsam libero velit
+              architecto magnam.
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore
+              culpa reprehenderit aliquid beatae voluptatem ut et quidem ipsum
+              hic, nesciunt incidunt ipsa modi sunt ipsam libero velit
+              architecto magnam.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section bg-light">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">Express.js</div>
+            <div class="skill-card">MongoDB</div>
+            <div class="skill-card">Git & GitHub</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section">
+        <div class="container">
+          <h2 class="section-title">Education</h2>
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Degree</th>
+                  <th>Institute</th>
+                  <th>Total Marks</th>
+                  <th>Obtained Marks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Bachelor</td>
+                  <td>IUB</td>
+                  <td>4.00</td>
+                  <td>3.20</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Bachelor</td>
+                  <td>IUB</td>
+                  <td>4.00</td>
+                  <td>3.20</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Bachelor</td>
+                  <td>IUB</td>
+                  <td>4.00</td>
+                  <td>3.20</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Bachelor</td>
+                  <td>IUB</td>
+                  <td>4.00</td>
+                  <td>3.20</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact-me" class="section bg-light">
+        <div class="container">
+          <h2 class="section-title">Contact Me</h2>
+          <form class="contact-form">
+            <input type="text" placeholder="Name" required />
+            <input type="email" placeholder="Email" required />
+            <textarea
+              placeholder="Your message..."
+              rows="5"
+              required
+            ></textarea>
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="#about-me">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact-me">Contact</a>
+          </div>
+          <div class="footer-section">
+            <h3>Connect</h3>
+            <a href="#" target="_blank">LinkedIn</a>
+            <a href="#" target="_blank">GitHub</a>
+            <a href="#" target="_blank">Twitter</a>
+            <a href="#" target="_blank">Facebook</a>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>Email: jameel@example.com</p>
+            <p>Phone: +92 324 2577034</p>
+            <p>Location: Bahawalpur, Pakistan</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2026 Muhammad Jameel. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
